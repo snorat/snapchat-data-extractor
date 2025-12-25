@@ -1,0 +1,38 @@
+# Données personnelles
+*.zip
+json/
+html/
+extracted_images/
+index.html
+
+# Fichiers temporaires
+*.tmp
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.DS_Store
+
+# Fichiers de test
+test_*.py
+*_test.py
+
